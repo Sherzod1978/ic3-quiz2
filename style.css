@@ -1,0 +1,137 @@
+:root {
+    --blue: #1a73e8;
+    --green: #28a745;
+    --red: #dc3545;
+    --gray: #f8f9fa;
+    --border: #dadce0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #eef2f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.quiz-container {
+    background: white;
+    width: 95%;
+    max-width: 750px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Progress & Timer */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+#timer { color: var(--red); }
+
+.progress-container {
+    background: #eee;
+    height: 12px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    background: var(--blue);
+    width: 0%;
+    height: 100%;
+    transition: 0.5s ease;
+}
+
+/* Question & Options */
+#question-text {
+    font-size: 1.25rem;
+    margin-bottom: 25px;
+    color: #202124;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.opt-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 12px;
+    text-align: left;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.opt-btn:hover {
+    background: #f8f9fa;
+    border-color: var(--blue);
+}
+
+/* Drag-Drop / Select Rows */
+.row-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--gray);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.row-item span { flex: 1; padding-right: 15px; }
+
+select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 0.9rem;
+}
+
+/* Buttons */
+.main-btn {
+    width: 100%;
+    padding: 18px;
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.1rem;
+    margin-top: 15px;
+}
+
+.main-btn:hover { background: #1557b0; }
+
+.hidden { display: none; }
+
+/* Review area */
+.review-area {
+    text-align: left;
+    max-height: 350px;
+    overflow-y: auto;
+    margin-top: 25px;
+    padding: 15px;
+    border-top: 2px solid #eee;
+}
+
+.review-q {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}

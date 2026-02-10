@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IC3 GS6 Exam Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <div id="quiz-ui">
+            <header>
+                <div class="header-top">
+                    <div id="timer">Time: 30:00</div>
+                    <div id="progress-text">Question: 1/15</div>
+                </div>
+                <div class="progress-container">
+                    <div id="progress-bar"></div>
+                </div>
+            </header>
+
+            <main id="quiz-body">
+                <h2 id="question-text">Loading question...</h2>
+                <div id="options-container"></div>
+            </main>
+
+            <footer>
+                <button id="action-btn" class="main-btn hidden">Check Answer</button>
+            </footer>
+        </div>
+
+        <section id="result-screen" class="hidden">
+            <h1>Exam Results</h1>
+            <div class="score-circle" id="final-score">0%</div>
+            <p id="final-stats"></p>
+            <div class="review-area" id="review-area"></div>
+            <button onclick="location.reload()" class="main-btn">Restart Exam</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
